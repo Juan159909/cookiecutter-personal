@@ -1,0 +1,8 @@
+{
+  "project_title": "Cookiecutter personal",
+  "project_slug": "Cookiecutter_personal",
+  "project_description": "A personal cookiecutter template for my projects",
+  "project_author_name": "Your Name",
+  "project_package": ["All", "Minimal"],
+  "python_version": "3.7"
+}
